@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us | Chai Culture</title>
+<style>
+    *{
+        overscroll-behavior: none;
+  touch-action: manipulation;
+  overflow: hidden;    }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)),
+                url("https://images.pexels.com/photos/15347182/pexels-photo-15347182.jpeg") center/cover no-repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+
+  .contact-box {
+    background: rgba(0,0,0,0.75);
+    padding: 60px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 650px; /* desktop size */
+    box-shadow: 0 0 35px rgba(0,180,120,0.5);
+    text-align: center;
+  }
+
+  .contact-box h2 {
+    margin-bottom: 15px;
+    font-size: 40px; /* desktop heading */
+    letter-spacing: 1px;
+  }
+
+  .contact-box p {
+    font-size: 20px;
+    opacity: 0.95;
+    margin-bottom: 25px;
+  }
+
+  .contact-box input,
+  .contact-box textarea {
+    width: 100%;
+    padding: 16px;
+    margin: 12px 0;
+    background: transparent;
+    border: 1.5px solid rgba(0,180,120,0.6);
+    border-radius: 12px;
+    color: white;
+    outline: none;
+    resize: none;
+    font-size: 18px;
+  }
+
+  .contact-box input:focus,
+  .contact-box textarea:focus {
+    box-shadow: 0 0 14px rgba(0,180,120,0.8);
+  }
+
+  .contact-btn {
+    margin-top: 20px;
+    padding: 16px;
+    width: 100%;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0fa36b, #0c6d4c);
+    color: white;
+    font-size: 20px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 16px rgba(0,180,120,0.6);
+  }
+
+  .contact-btn:hover {
+    box-shadow: 0 0 24px rgba(0,180,120,1);
+    transform: scale(1.03);
+  }
+
+  .footer-text {
+    margin-top: 15px;
+    font-size: 16px;
+    opacity: 0.75;
+  }
+
+  /* Medium screens */
+  @media (max-width: 1024px) {
+    .contact-box {
+      padding: 55px;
+      max-width: 520px;
+    }
+
+    .contact-box h2 {
+      font-size: 36px;
+    }
+
+    .contact-box p {
+      font-size: 18px;
+    }
+
+    .contact-box input,
+    .contact-box textarea {
+      font-size: 16px;
+      padding: 14px;
+    }
+
+    .contact-btn {
+      font-size: 18px;
+      padding: 14px;
+    }
+
+    .footer-text {
+      font-size: 14px;
+    }
+  }
+
+  /* Small screens */
+  @media (max-width: 768px) {
+    .contact-box {
+      padding: 50px;
+      width: 98%; /* almost full screen */
+    }
+
+    .contact-box h2 {
+      font-size: 48px; /* very large heading */
+    }
+
+    .contact-box p {
+      font-size: 22px; /* large readable paragraph */
+    }
+
+    .contact-box input,
+    .contact-box textarea {
+      font-size: 20px; /* large input text */
+      padding: 18px;  /* bigger input padding */
+    }
+
+    .contact-btn {
+      font-size: 22px; /* bigger button text */
+      padding: 18px;
+    }
+
+    .footer-text {
+      font-size: 18px; /* large footer text */
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="contact-box">
+  <h2>Contact Chai Culture</h2>
+  <p>We’d love to hear from you. Let’s brew a conversation.</p>
+
+  <input type="text" placeholder="Your Name">
+  <input type="email" placeholder="Your Email">
+  <textarea rows="4" placeholder="Your Message"></textarea>
+
+  <button class="contact-btn">SEND MESSAGE</button>
+
+  <div class="footer-text">
+    Our team will get back to you within 24 hours.
+  </div>
+</div>
+
+</body>
+</html>

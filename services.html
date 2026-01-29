@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Services | Chai Culture</title>
+<style>
+     *{
+        overscroll-behavior: none;
+  touch-action: manipulation;
+  overflow: hidden;    }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)),
+                url("https://images.pexels.com/photos/15347182/pexels-photo-15347182.jpeg") center/cover no-repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: auto;             /* allow scrolling */
+    scrollbar-width: none;      /* Firefox */
+    -ms-overflow-style: none;   /* IE 10+ */
+  }
+
+  body::-webkit-scrollbar {
+    display: none;              /* Chrome, Safari, Opera */
+  }
+
+  .services-box {
+    background: rgba(0,0,0,0.75);
+    padding: 60px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 700px; /* bigger for desktops */
+    box-shadow: 0 0 40px rgba(0,180,120,0.5);
+    text-align: center;
+  }
+
+  .services-box h2 {
+    margin-bottom: 20px;
+    font-size: 42px; /* large heading for desktop */
+    letter-spacing: 1px;
+  }
+
+  .services-box p {
+    font-size: 22px; /* desktop paragraph */
+    opacity: 0.95;
+    margin-bottom: 30px;
+  }
+
+  .service-item {
+    border: 1px solid rgba(0,180,120,0.4);
+    border-radius: 16px;
+    padding: 18px;
+    margin: 14px 0;
+    transition: 0.3s ease;
+  }
+
+  .service-item:hover {
+    box-shadow: 0 0 16px rgba(0,180,120,0.8);
+    transform: scale(1.03);
+  }
+
+  .service-title {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+    font-size: 20px; /* desktop title */
+  }
+
+  .service-desc {
+    font-size: 18px; /* desktop description */
+    opacity: 0.85;
+  }
+
+  /* Medium screens */
+  @media (max-width: 1024px) {
+    .services-box {
+      padding: 55px;
+      max-width: 550px;
+    }
+
+    .services-box h2 {
+      font-size: 38px;
+    }
+
+    .services-box p {
+      font-size: 20px;
+    }
+
+    .service-item {
+      padding: 16px;
+    }
+
+    .service-title {
+      font-size: 18px;
+    }
+
+    .service-desc {
+      font-size: 17px;
+    }
+  }
+
+  /* Small screens */
+  @media (max-width: 768px) {
+    .services-box {
+      padding: 55px;
+      width: 98%; /* almost full screen */
+    }
+
+    .services-box h2 {
+      font-size: 60px; /* really large heading */
+    }
+
+    .services-box p {
+      font-size: 28px; /* big paragraph */
+    }
+
+    .service-item {
+      padding: 24px; /* large padding for mobile */
+    }
+
+    .service-title {
+      font-size: 28px; /* very large title */
+    }
+
+    .service-desc {
+      font-size: 24px; /* very readable description */
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="services-box">
+  <h2>Our Services</h2>
+  <p>Experience the art of tea, crafted with tradition and elegance.</p>
+
+  <div class="service-item">
+    <div class="service-title">Premium Masala Chai</div>
+    <div class="service-desc">Authentic Indian spices blended for a rich, royal flavor.</div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-title">Herbal & Wellness Teas</div>
+    <div class="service-desc">Soothing blends designed to relax and rejuvenate your soul.</div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-title">Tea Tasting Sessions</div>
+    <div class="service-desc">Guided experiences to explore aromas, textures, and traditions.</div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-title">Private Events & Catering</div>
+    <div class="service-desc">Bring the royal chai experience to your special occasions.</div>
+  </div>
+</div>
+
+</body>
+</html>

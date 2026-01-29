@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sign Up | Chai Culture</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+                url("https://images.pexels.com/photos/15347182/pexels-photo-15347182.jpeg") center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+  .signup-box {
+    background: rgba(0,0,0,0.75);
+    padding: 50px;
+    border-radius: 20px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 0 30px rgba(0,180,120,0.5);
+    text-align: center;
+  }
+
+  .signup-box h2 {
+    margin-bottom: 15px;
+    font-size: 32px;
+    letter-spacing: 1px;
+  }
+
+  .signup-box p {
+    font-size: 16px;
+    opacity: 0.85;
+    margin-bottom: 30px;
+  }
+
+  .signup-box input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    background: transparent;
+    border: 1.5px solid rgba(0,180,120,0.6);
+    border-radius: 12px;
+    color: white;
+    outline: none;
+    font-size: 16px;
+  }
+
+  .signup-box input:focus {
+    box-shadow: 0 0 12px rgba(0,180,120,0.8);
+  }
+
+  .signup-btn {
+    margin-top: 20px;
+    padding: 14px;
+    width: 100%;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0fa36b, #0c6d4c);
+    color: white;
+    font-size: 18px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 14px rgba(0,180,120,0.7);
+  }
+
+  .signup-btn:hover {
+    box-shadow: 0 0 22px rgba(0,180,120,1);
+    transform: scale(1.05);
+  }
+
+  .footer-text {
+    margin-top: 15px;
+    font-size: 14px;
+    opacity: 0.7;
+  }
+
+  /* Small screens - full scaling */
+  @media (max-width: 768px) {
+    .signup-box {
+      width: 98%;
+      height: 95vh;      /* almost full screen height */
+      padding: 60px 30px; /* more padding */
+      border-radius: 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .signup-box h2 {
+      font-size: 72px;   /* massive heading */
+    }
+
+    .signup-box p {
+      font-size: 28px;   /* very large paragraph */
+      margin-bottom: 40px;
+    }
+
+    .signup-box input {
+      font-size: 28px;   /* huge inputs */
+      padding: 24px;
+      margin: 15px 0;
+    }
+
+    .signup-btn {
+      font-size: 32px;   /* huge button */
+      padding: 28px;
+    }
+
+    .footer-text {
+      font-size: 22px;   /* large footer */
+      margin-top: 30px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="signup-box">
+  <h2>Join Chai Culture</h2>
+  <p>Brew with tradition. Sip with royalty.</p>
+
+  <input type="text" placeholder="Full Name">
+  <input type="email" placeholder="Email Address">
+  <input type="password" placeholder="Password">
+  <input type="password" placeholder="Confirm Password">
+
+  <button class="signup-btn">CREATE ACCOUNT</button>
+
+  <div class="footer-text">
+    By signing up, you agree to our Terms & Privacy Policy.
+  </div>
+</div>
+
+</body>
+</html>
